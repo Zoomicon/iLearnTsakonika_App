@@ -31,3 +31,6 @@ see available [Releases](https://github.com/Zoomicon/iLearnTsakonika_App/release
 
 ![Beginner welcome grammar](https://raw.githubusercontent.com/Zoomicon/iLearnTsakonika_Gallery/main/Gallery/Assets/Images/Screenshots/Windows/Beginner/Welcome/Grammar/Beginner_Welcome_Grammar.el.png "Beginner welcome grammar")
 
+## Content
+
+The app pulls content dynamically from the app's [gallery](https://github.com/Zoomicon/iLearnTsakonika_Gallery) repository
