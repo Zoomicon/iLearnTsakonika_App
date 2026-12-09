@@ -24,3 +24,9 @@ see available [Releases](https://github.com/Zoomicon/iLearnTsakonika_App/release
 ## Content
 
 The app pulls content dynamically from the app's [gallery](https://github.com/Zoomicon/iLearnTsakonika_Gallery) repository
+
+## Support
+
+You can report issues and provide suggestions for enhancement at:
+
+https://github.com/Zoomicon/iLearnTsakonika_App/issues
